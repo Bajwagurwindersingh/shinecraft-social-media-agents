@@ -1,0 +1,18 @@
+{
+  "id": "sample-welcome",
+  "status": "pending",
+  "created_at": "2026-12-30T10:00:00+11:00",
+  "channels": [
+    "instagram",
+    "facebook_page",
+    "tiktok",
+    "youtube_shorts",
+    "threads",
+    "google_business_profile"
+  ],
+  "caption": "SAMPLE POST - not a real post. This package exists only to test the queue tool. Shine Craft Detailing Hub - mobile car detailing in Pakenham and the south-east. Ceramic coating, cut & polish, full details. Call 0400 889 093.",
+  "scheduled_time": "2026-12-31T18:00:00+11:00",
+  "video_file": "video.mp4",
+  "service": "sample",
+  "suburb": "Pakenham"
+}

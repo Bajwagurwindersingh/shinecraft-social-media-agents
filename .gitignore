@@ -1,0 +1,19 @@
+# Secrets — never commit keys
+.env
+*.key
+
+# Video files and queue media — too big for git, kept on disk only
+queue/**/*.mp4
+queue/**/*.mov
+queue/**/*.jpg
+queue/**/*.jpeg
+queue/**/*.png
+queue/**/*.webp
+
+# Python
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db
